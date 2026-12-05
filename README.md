@@ -1,3 +1,4 @@
+Exercice 2
 5-
 les deux variable "note" et "Note" sont differentes parce que php est sensible à la case. 
 
