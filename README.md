@@ -1,10 +1,15 @@
 5-
-les deux variable "note" et "Note" sont differentes parce que php est sensible à la case, cela veut dire qu'il existe une difference entre le majuscule et le miniscule. 
+les deux variable "note" et "Note" sont differentes parce que php est sensible à la case. 
 
-$a : valide. 
-$_a : valide. 
-$a_a : valide.
-$AAA
-$a!
-$1a
-$a1
+Noms de variables valides :
+$a : commence par une lettre.
+$_a : on peut commencer par underscore. 
+$a_a : underscore est autorisé.
+$AAA : que des lettres, majuscules autorisé.
+$a1 : les chiffres sont autorisés après le 1er caractere.
+
+
+Noms de variables invalides : 
+$a! : le caractere special "!" n'est pas autorisé
+$1a : un variable ne peut pas commencer pas un chiffre.
+
