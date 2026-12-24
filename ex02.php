@@ -1,20 +1,29 @@
 <?php
 
-$nom ="resu" ;
-$prenom = "__9";
-$formation ="IAP";
+$nom ="Ali" ;
+$prenom = "Yassine";
+$age = 20;
+$formation ="Programmation Web 2";
+
+$presentation = " Je m'appelle " . $prenom . " " . $nom . ", j'ai " . $age . " ans et je suis en formation " . $formation . ".";
+$presentation .= " J'apprends PHP.";
 
 $note = 12; 
 $Note = 16; 
 
-
-
-$presentation = " Je m'appelle " . $nom . " " . $prenom . " je fais des etudes en " . $formation . ". <br>";
-echo $presentation;
-$presentation = " Je m'appelle " . $nom . " " . $prenom . " je fais des études en " . $formation . "," ;
-$presentation .= " J'apprends PHP.";
-echo $presentation;
-
-echo "<br>1er note : $note, 2eme note : $Note<br>";
-
 ?>
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+	<meta charset="UTF-8">
+	<title>Exercice 02</title>
+</head>
+<body>
+	<h1>Exercice 2</h1>
+	<p><?= htmlspecialchars($presentation, ENT_QUOTES, 'UTF-8') ?></p>
+	<p>Note ($note) : <?= $note ?></p>
+	<p>Note ($Note) : <?= $Note ?></p>
+</body>
+</html>
+
